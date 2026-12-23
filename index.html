@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFBF4">
+  <title>2027 연금저축·IRP 세액공제 &amp; 은퇴 적립액 계산기 | 연금나침반</title>
+  <meta name="description" content="2027년 기준 연금저축 600만원·IRP 합산 900만원 세액공제(16.5%·13.2%, 최대 148만 5천원 환급), 청년 퇴직연금 15% 특례, ISA 만기 전환 추가한도, 은퇴 시점 적립액, 연금 수령 나이별 세금(5.5%·4.4%·3.3%, 연 1,500만원 분리과세)까지 한 번에 모의계산합니다.">
+  <meta name="keywords" content="연금저축 세액공제 계산기, IRP 세액공제 계산기, 2027 연금저축 한도, 연금저축 600만원, IRP 900만원, 세액공제 16.5% 13.2%, 최대 148만 5천원, 최대 118만 8천원, ISA 만기 전환 추가한도, 청년 퇴직연금 15%, 연금소득세 5.5% 4.4% 3.3%, 연금 1500만원 분리과세, 연금소득공제, 은퇴 적립 계산기, 연금나침반">
+  <meta name="author" content="연금나침반">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/pension-savings-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="연금나침반 — 2027 연금저축·IRP 세액공제 &amp; 은퇴 적립액 계산기">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="2027 연금저축·IRP 세액공제 &amp; 은퇴 적립액 계산기 | 연금나침반">
+  <meta property="og:description" content="연금저축 600만원·IRP 합산 900만원 세액공제, 16.5%·13.2% 공제율, ISA 전환 추가한도, 은퇴 적립액과 연금 수령 세금까지 2027년 기준으로 1분 만에 계산해 보세요.">
+  <meta property="og:url" content="https://koreansumilim.github.io/pension-savings-calc/">
+  <meta property="og:image" content="https://koreansumilim.github.io/pension-savings-calc/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="연금나침반 — 2027 연금저축·IRP 세액공제 &amp; 은퇴 적립액 계산기">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027 연금저축·IRP 세액공제 &amp; 은퇴 적립액 계산기 — 연금나침반">
+  <meta name="twitter:description" content="연금저축 600만원·IRP 900만원, 16.5%·13.2% 세액공제와 은퇴 적립액·연금 수령 세금을 2027년 기준으로 계산해 보세요.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/pension-savings-calc/previews/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F6E9E'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23FFF4DC' stroke-width='4'/%3E%3Cpath d='M41 23l-6 12-12 6 6-12z' fill='%23F7C4A8'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23FFF4DC'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2027년 연금저축·IRP 세액공제 한도는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연금저축계좌는 연 600만원, 연금저축과 IRP·DC형 퇴직연금계좌 본인 추가납입을 합하면 연 900만원까지 세액공제 대상입니다(소득세법 제59조의3). 2027년에도 한도는 그대로 유지됐습니다. 연금계좌 전체 납입한도는 연 1,800만원이라 900만원을 넘겨 넣을 수는 있지만, 900만원을 넘는 금액은 세액공제되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "세액공제율 16.5%와 13.2%는 어떻게 나뉘나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "근로소득만 있으면 총급여 5,500만원 이하 16.5%, 초과 13.2%입니다. 근로 외 종합소득이 있으면 종합소득금액 4,500만원 이하 16.5%, 초과 13.2% 기준을 적용합니다. 조문의 세액공제율은 15%·12%이고 여기에 지방소득세 10%를 더해 체감 16.5%·13.2%가 됩니다. 900만원을 가득 채우면 최대 148만 5천원(16.5%) 또는 118만 8천원(13.2%)을 돌려받아요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년부터 바뀌는 청년 퇴직연금 세액공제가 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 12월 22일 공포된 소득세법(법률 제22151호, 2027년 1월 1일 시행)에 따라, 종합소득이 있는 청년이 퇴직연금계좌(IRP·DC형 본인 추가납입)에 넣은 금액은 소득 수준과 관계없이 15%(지방소득세 포함 16.5%) 세액공제율이 적용됩니다. 총급여 5,500만원을 넘는 청년의 퇴직연금 납입분이 12%에서 15%로 오르는 것입니다. 연금저축계좌 납입분은 특례 대상이 아니고, 청년의 나이 기준은 아직 공개되지 않은 시행령에서 정합니다(정부안은 만 15~34세·군 복무 최대 6년 차감)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ISA 만기자금을 옮기면 세액공제가 더 늘어나나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ISA 계약기간이 만료된 날부터 60일 이내에 잔액을 연금저축·IRP로 옮기면 옮긴 금액의 10%, 최대 300만원이 기본 한도(900만원)와 별도로 추가 공제됩니다. 2027년 1월 1일 이후 납입분부터는 생산적금융 ISA 전환금도 같은 300만원 한도에 합산되고, 직전 2개 과세기간에 전환금으로 공제받은 금액을 300만원에서 차감합니다. 300만원은 공제 대상액 한도이므로 16.5% 구간이면 세금이 49만 5천원, 13.2% 구간이면 39만 6천원 줄어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "12월 31일을 넘겨 넣으면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연금계좌 세액공제는 그해 12월 31일까지 실제로 납입한 금액만 인정합니다. 금융회사 시스템 마감 시간이 다를 수 있어 며칠 여유를 두는 것이 안전해요. 한도를 넘겨 납입한 금액은 이월공제를 신청하면 다음 연도 세액공제 대상으로 돌릴 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연금을 받을 때 세금은 얼마나 떼나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "세액공제를 받은 납입액과 운용수익을 연금으로 받으면 받는 해의 나이에 따라 확정기간형은 55~69세 5.5%, 70~79세 4.4%, 80세 이상 3.3%(지방소득세 포함)가 떼입니다. 사망까지 받는 종신형 계약은 나이와 관계없이 3.3%입니다(2026년 1월 1일 이후 수령분). 세액공제를 받지 않은 원금은 비과세예요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연금수령액이 연 1,500만원을 넘으면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사적연금(연금저축·IRP 등) 합계가 연 1,500만원 이하면 위 저율 분리과세로 끝납니다. 1,500만원을 넘으면 넘은 돈만이 아니라 그해 받은 금액 전액이 16.5% 분리과세(15%+지방세) 또는 다른 소득과 합산한 종합과세 중 하나로 과세됩니다(소득세법 제14조·제64조의4). 다른 소득이 적으면 종합과세가, 많으면 16.5% 분리과세가 유리할 수 있어 다음 해 5월 신고 때 두 방식을 비교해 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연금소득공제는 어떻게 적용되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "종합과세를 선택하거나 공적연금이 있으면 총연금액에서 연금소득공제를 뺀 금액을 소득으로 봅니다(소득세법 제47조의2). 총연금액 350만원 이하 전액, 350~700만원 구간은 350만원+(초과분 40%), 700~1,400만원 구간은 490만원+(초과분 20%), 1,400만원 초과 구간은 630만원+(초과분 10%)이며 공제 한도는 900만원이에요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "55세 전에 중도 인출하면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연금 요건(만 55세 이후·가입 5년 경과·연금수령한도 내)을 갖추지 않고 꺼내면 연금외수령으로 보아 세액공제 받은 납입액과 운용수익에 기타소득세 16.5%(지방소득세 포함)가 붙습니다. 다만 3개월 이상 요양이나 천재지변 같은 부득이한 사유로 인출하면 연금소득세율로 낮아질 수 있어요. IRP는 추가로 인출 사유가 제한됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이 계산 결과만 믿어도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "본 계산기는 소득세법 제59조의3(연금계좌 세액공제)·제129조(원천징수세율)·제47조의2(연금소득공제)·제64조의4 및 2026년 12월 22일 공포된 개정 법률 제22151호를 바탕으로 한 참고용 모의계산입니다. 세액공제는 결정세액 한도에서만 적용되므로 산출세액이 적으면 환급액이 줄어들 수 있고, 청년 특례의 나이 기준·수령 시기별 원천징수, 종합과세 시 인적공제·건강보험료 영향 등은 단순화했습니다. 실제 세액은 국세청 홈택스 모의계산과 가입 금융회사·세무 전문가에게 확인하세요."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "연금나침반 — 2027 연금저축·IRP 세액공제 & 은퇴 적립액 계산기",
+    "url": "https://koreansumilim.github.io/pension-savings-calc/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "ko-KR",
+    "description": "2027년 기준 연금저축·IRP 세액공제(600만·900만원, 16.5%·13.2%), 은퇴 적립액, 연금 수령 세금을 계산하는 무료 웹툴.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#ps-calculator">계산기로 바로가기</a>
+
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="연금나침반 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+            <circle cx="20" cy="20" r="13" stroke="#2F6E9E" stroke-width="2.4"/>
+            <path d="M26.5 13.5l-4 8.5-8.5 4 4-8.5z" fill="#F7C4A8" stroke="#D9774A" stroke-width="1.2"/>
+            <circle cx="20" cy="20" r="2" fill="#2F6E9E"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>연금나침반</strong>
+          <small>pension compass · 2027</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="주요 섹션">
+        <a href="#ps-calculator">계산기</a>
+        <a href="#guide">한도·세율</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">출처</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-kicker">2027-01-01 시행 기준 · 2026-12-22 공포 소득세법(법률 제22151호) 반영 · 2026-12-24 확인</p>
+      <h1 id="hero-title">연금저축·IRP, <em>넣는 만큼 돌려받고</em><br>은퇴까지 굴려서 받을 때 세금까지</h1>
+      <p class="hero-sub">세액공제 → 은퇴 적립 → 연금 수령 세금, 세 단계를 탭 하나씩 넘기며 계산해요. 가입·로그인 없이 브라우저에서 바로 계산되고, 입력값은 서버로 전송되지 않아요.</p>
+      <ul class="hero-stats" aria-label="핵심 기준">
+        <li>연금저축 600만 · 합산 900만원</li>
+        <li>16.5% / 13.2% · 최대 148만 5천원</li>
+        <li>연 1,500만원 이하 5.5~3.3%</li>
+      </ul>
+    </section>
+
+    <section class="calc-section" id="ps-calculator" aria-labelledby="calc-title">
+      <h2 id="calc-title" class="sr-only">연금나침반 계산기</h2>
+
+      <div class="stage-rail" role="list" aria-label="연금 3단계">
+        <div class="stage-step is-active" data-stage="credit" role="listitem">
+          <span class="stage-num">STEP 1</span>
+          <strong>납입 · 세액공제</strong>
+          <span class="stage-desc">12월 31일 전에 넣으면 연말정산에서 돌려받아요</span>
+        </div>
+        <div class="stage-step" data-stage="growth" role="listitem">
+          <span class="stage-num">STEP 2</span>
+          <strong>적립 · 운용</strong>
+          <span class="stage-desc">은퇴까지 매년 납입액이 복리로 쌓여요</span>
+        </div>
+        <div class="stage-step" data-stage="tax" role="listitem">
+          <span class="stage-num">STEP 3</span>
+          <strong>연금 수령 · 세금</strong>
+          <span class="stage-desc">55세 이후 나이에 따라 5.5% → 3.3%</span>
+        </div>
+      </div>
+
+      <div class="tab-bar" role="tablist" aria-label="계산 단계">
+        <button type="button" class="tab-pill is-active" id="tab-credit" data-tab="credit" role="tab" aria-selected="true" aria-controls="panel-credit"><span class="pill-num">1</span>세액공제</button>
+        <button type="button" class="tab-pill" id="tab-growth" data-tab="growth" role="tab" aria-selected="false" aria-controls="panel-growth" tabindex="-1"><span class="pill-num">2</span>은퇴 적립</button>
+        <button type="button" class="tab-pill" id="tab-tax" data-tab="tax" role="tab" aria-selected="false" aria-controls="panel-tax" tabindex="-1"><span class="pill-num">3</span>수령 세금</button>
+      </div>
+
+      <div class="calc-card">
+        <form id="ps-form" novalidate>
+          <!-- ===================== PANEL 1: 세액공제 ===================== -->
+          <div class="tab-panel" id="panel-credit" data-panel="credit" role="tabpanel" aria-labelledby="tab-credit">
+            <div class="panel-grid">
+              <div class="panel-input">
+                <div class="panel-head">
+                  <h2>연금저축·IRP 세액공제 계산</h2>
+                  <p>소득 구간과 계좌별 납입액을 넣으면 예상 환급액과 남은 한도를 알려드려요.</p>
+                </div>
+
+                <div class="field">
+                  <span class="field-label" id="income-type-label">소득 기준</span>
+                  <div class="seg-toggle" role="radiogroup" aria-labelledby="income-type-label">
+                    <label><input type="radio" name="ps-income-type" value="salary" checked><span>근로소득만 (총급여)</span></label>
+                    <label><input type="radio" name="ps-income-type" value="total"><span>근로 외 소득 있음 (종합소득)</span></label>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="ps-income">총급여 (또는 종합소득금액) <span class="unit">만원</span></label>
+                  <input type="number" id="ps-income" name="ps-income" min="0" max="100000" step="100" inputmode="numeric" value="5000" autocomplete="off">
+                  <div class="chip-row" aria-label="소득 빠른 선택">
+                    <button type="button" class="chip-btn" data-income="3000">3,000만</button>
+                    <button type="button" class="chip-btn" data-income="4500">4,500만</button>
+                    <button type="button" class="chip-btn" data-income="5500">5,500만</button>
+                    <button type="button" class="chip-btn" data-income="7000">7,000만</button>
+                    <button type="button" class="chip-btn" data-income="10000">1억</button>
+                  </div>
+                  <p class="field-hint" id="cr-rate-note">총급여 5,000만원 ≤ 5,500만원 → 16.5% 구간</p>
+                </div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ps-pension">연금저축 납입액 <span class="unit">만원 / 연</span></label>
+                    <input type="number" id="ps-pension" name="ps-pension" min="0" max="1800" step="10" inputmode="numeric" value="600" autocomplete="off">
+                    <div class="chip-row" aria-label="연금저축 빠른 선택">
+                      <button type="button" class="chip-btn" data-pension="0">0</button>
+                      <button type="button" class="chip-btn" data-pension="300">300만</button>
+                      <button type="button" class="chip-btn" data-pension="600">600만</button>
+                    </div>
+                    <p class="field-hint">연금저축만 넣으면 연 600만원까지 공제 대상이에요.</p>
+                  </div>
+                  <div class="field">
+                    <label for="ps-irp">IRP·퇴직연금 본인 추가납입 <span class="unit">만원 / 연</span></label>
+                    <input type="number" id="ps-irp" name="ps-irp" min="0" max="1800" step="10" inputmode="numeric" value="300" autocomplete="off">
+                    <div class="chip-row" aria-label="IRP 빠른 선택">
+                      <button type="button" class="chip-btn" data-irp="0">0</button>
+                      <button type="button" class="chip-btn" data-irp="300">300만</button>
+                      <button type="button" class="chip-btn" data-irp="900">900만</button>
+                    </div>
+                    <p class="field-hint">연금저축과 합쳐 900만원까지 공제 대상이에요. 회사가 넣는 부담금·옮겨온 퇴직금은 제외.</p>
+                  </div>
+                </div>
+
+                <div class="check-field">
+                  <input type="checkbox" id="ps-youth" name="ps-youth">
+                  <label for="ps-youth">청년(만 15~34세·시행령 예정) · 퇴직연금계좌 납입 15% 특례 적용
+                    <span class="check-hint">2027-01-01 신설. 총급여 5,500만원을 넘어도 IRP·DC형 본인 추가납입분은 16.5%(지방세 포함). 나이 기준은 시행령 확인 필요.</span>
+                  </label>
+                </div>
+
+                <details class="advanced">
+                  <summary>ISA 만기 전환금이 있다면 추가한도 계산 (선택)</summary>
+                  <div class="adv-body">
+                    <div class="field-row">
+                      <div class="field">
+                        <label for="ps-isa">ISA 만기 전환금액 <span class="unit">만원</span></label>
+                        <input type="number" id="ps-isa" name="ps-isa" min="0" max="100000" step="100" inputmode="numeric" value="0" autocomplete="off">
+                        <p class="field-hint">만기일부터 60일 이내 연금계좌로 옮긴 금액의 10%, 최대 300만원 추가 공제.</p>
+                      </div>
+                      <div class="field">
+                        <label for="ps-isa-prior">직전 2개 과세기간 전환 공제 적용액 <span class="unit">만원</span></label>
+                        <input type="number" id="ps-isa-prior" name="ps-isa-prior" min="0" max="300" step="10" inputmode="numeric" value="0" autocomplete="off">
+                        <p class="field-hint">2027년 귀속부터 300만원 한도에서 직전 2개 과세기간 적용액을 차감해요.</p>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+
+                <div class="form-actions">
+                  <button type="button" class="btn btn-soft" id="copy-result">결과 복사</button>
+                  <button type="button" class="btn btn-ghost" id="copy-link">링크 복사</button>
+                  <button type="reset" class="btn btn-mini" id="ps-reset">처음 값으로</button>
+                </div>
+                <p class="form-footnote">입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산돼요.</p>
+              </div>
+
+              <div class="panel-result" aria-live="polite">
+                <div class="result-card" id="credit-result">
+                  <p class="result-kicker">2027년 기준 · 참고용 모의계산</p>
+                  <h3 class="result-title">예상 세액공제(환급)액</h3>
+                  <div class="result-main">
+                    <span class="result-main-label">돌려받을 세금 <span id="cr-rate">16.5%</span></span>
+                    <strong class="result-main-val" id="cr-credit" data-value="0">0원</strong>
+                    <p class="result-main-sub">공제 대상 <strong id="cr-eligible" data-value="0">0만원</strong> · 지방소득세 포함 기준</p>
+                  </div>
+
+                  <div class="progress-wrap">
+                    <div class="progress-label"><span>기본 한도 사용</span><span id="cr-bar-label">900만원 중 <b id="cr-remaining" data-value="900">900만원</b> 남음</span></div>
+                    <div class="progress-track" id="cr-bar-wrap" role="progressbar" aria-label="기본 한도 900만원 사용률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                      <div class="progress-fill" id="cr-bar"></div>
+                    </div>
+                  </div>
+
+                  <div class="mini-grid">
+                    <div class="mini-stat">
+                      <span>남은 한도 더 넣으면</span>
+                      <strong id="cr-extra" data-value="0">0원</strong>
+                      <small>12월 31일 전 납입분까지</small>
+                    </div>
+                    <div class="mini-stat">
+                      <span>이 구간 최대 환급</span>
+                      <strong id="cr-max">0원</strong>
+                      <small>기본 900만 + ISA 300만 기준</small>
+                    </div>
+                  </div>
+
+                  <p class="result-verdict" id="cr-note">납입액을 입력하면 세액공제 규모가 바로 계산돼요.</p>
+                  <p class="result-breakdown" id="cr-breakdown"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===================== PANEL 2: 은퇴 적립 ===================== -->
+          <div class="tab-panel" id="panel-growth" data-panel="growth" role="tabpanel" aria-labelledby="tab-growth" hidden>
+            <div class="panel-grid">
+              <div class="panel-input">
+                <div class="panel-head">
+                  <h2>은퇴 적립액 계산</h2>
+                  <p>지금 적립액과 매년 납입액이 은퇴(연금 개시) 나이까지 불어나면 얼마가 될지 계산해요.</p>
+                </div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ps-age">현재 나이 <span class="unit">세</span></label>
+                    <input type="number" id="ps-age" name="ps-age" min="19" max="90" step="1" inputmode="numeric" value="35" autocomplete="off">
+                  </div>
+                  <div class="field">
+                    <label for="ps-retire-age">연금 개시 나이 <span class="unit">세</span></label>
+                    <input type="number" id="ps-retire-age" name="ps-retire-age" min="20" max="95" step="1" inputmode="numeric" value="65" autocomplete="off">
+                    <p class="field-hint">만 55세 이후·가입 5년 경과부터 연금 수령 가능.</p>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="ps-balance">현재 연금계좌 적립액 <span class="unit">만원</span></label>
+                  <input type="number" id="ps-balance" name="ps-balance" min="0" max="1000000" step="100" inputmode="numeric" value="1000" autocomplete="off">
+                </div>
+
+                <div class="field">
+                  <label for="ps-annual">앞으로 매년 납입액 <span class="unit">만원 / 연</span></label>
+                  <input type="number" id="ps-annual" name="ps-annual" min="0" max="1800" step="50" inputmode="numeric" value="900" autocomplete="off">
+                  <p class="field-hint">세액공제 한도에 맞춰 연 900만원을 기본값으로 두었어요. 연금계좌 납입한도는 연 1,800만원이에요.</p>
+                </div>
+
+                <div class="field">
+                  <label for="ps-return">연 기대수익률 <span class="unit">%</span></label>
+                  <input type="number" id="ps-return" name="ps-return" min="0" max="20" step="0.1" inputmode="decimal" value="5" autocomplete="off">
+                  <p class="field-hint">원금·수익률을 보장하지 않는 가정값이에요. 물가상승률과 세금은 반영하지 않았어요.</p>
+                </div>
+
+                <div class="form-actions">
+                  <button type="button" class="btn btn-soft" id="copy-result-2" data-copy-target="growth">결과 복사</button>
+                  <button type="button" class="btn btn-ghost" id="copy-link-2">링크 복사</button>
+                </div>
+                <p class="form-footnote">월 복리·연 납입액의 1/12을 매월 납입하는 것으로 단순화한 참고용 추정이에요.</p>
+              </div>
+
+              <div class="panel-result" aria-live="polite">
+                <div class="result-card" id="growth-result">
+                  <p class="result-kicker">은퇴 적립 타임라인</p>
+                  <h3 class="result-title"><span id="gr-years">30년 (35세 → 65세)</span> 후</h3>
+                  <div class="result-main">
+                    <span class="result-main-label">은퇴 시점 예상 적립액 <small id="gr-return-label">연 5% 가정</small></span>
+                    <strong class="result-main-val" id="gr-balance" data-value="0">0원</strong>
+                  </div>
+                  <div class="mini-grid">
+                    <div class="mini-stat"><span>총 납입 원금</span><strong id="gr-principal" data-value="0">0원</strong><small>현재 적립액 + 납입액</small></div>
+                    <div class="mini-stat"><span>운용수익</span><strong id="gr-growth" data-value="0">0원</strong><small>복리 가정</small></div>
+                  </div>
+                  <p class="result-verdict" id="gr-verdict">나이와 납입액을 입력하면 은퇴 시점 적립액이 계산돼요.</p>
+
+                  <div class="timeline-block">
+                    <h4 class="timeline-title">나이별 예상 잔액 타임라인</h4>
+                    <ol class="timeline" id="gr-timeline"></ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===================== PANEL 3: 수령 세금 ===================== -->
+          <div class="tab-panel" id="panel-tax" data-panel="tax" role="tabpanel" aria-labelledby="tab-tax" hidden>
+            <div class="panel-grid">
+              <div class="panel-input">
+                <div class="panel-head">
+                  <h2>연금 수령 세금 계산</h2>
+                  <p>연금으로 받을 때 나이와 연간 수령액에 따라 떼는 연금소득세를 계산해요.</p>
+                </div>
+
+                <div class="field">
+                  <label for="ps-annual-pension">연간 연금 수령액 <span class="unit">만원 / 연</span></label>
+                  <input type="number" id="ps-annual-pension" name="ps-annual-pension" min="0" max="100000" step="50" inputmode="numeric" value="1200" autocomplete="off">
+                  <div class="chip-row" aria-label="수령액 빠른 선택">
+                    <button type="button" class="chip-btn" data-annual-pension="600">600만</button>
+                    <button type="button" class="chip-btn" data-annual-pension="1200">1,200만</button>
+                    <button type="button" class="chip-btn" data-annual-pension="1500">1,500만</button>
+                    <button type="button" class="chip-btn" data-annual-pension="1800">1,800만</button>
+                  </div>
+                  <p class="field-hint">세액공제 받은 납입액과 운용수익에서 받는 사적연금(연금저축·IRP 등) 합계. 퇴직금 재원·국민연금은 제외해요.</p>
+                </div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="ps-tax-age">연금 받는 나이 <span class="unit">세</span></label>
+                    <input type="number" id="ps-tax-age" name="ps-tax-age" min="19" max="110" step="1" inputmode="numeric" value="65" autocomplete="off">
+                    <p class="field-hint">55세 미만이면 기타소득세 16.5%.</p>
+                  </div>
+                </div>
+
+                <div class="check-field">
+                  <input type="checkbox" id="ps-life" name="ps-life">
+                  <label for="ps-life">종신형 연금(사망까지 수령 · 중도해지 불가) 계약이에요
+                    <span class="check-hint">나이와 관계없이 3.3%(지방소득세 포함) — 2026-01-01 이후 수령분부터.</span>
+                  </label>
+                </div>
+
+                <div class="field">
+                  <label for="ps-other-income">다른 종합소득 과세표준 <span class="unit">만원 / 연</span> <small>(선택)</small></label>
+                  <input type="number" id="ps-other-income" name="ps-other-income" min="0" max="1000000" step="100" inputmode="numeric" value="0" autocomplete="off">
+                  <p class="field-hint">연 1,500만원을 넘을 때 16.5% 분리과세와 종합과세를 비교해요. 인적공제·세액공제는 반영하지 않은 단순 추정이에요.</p>
+                </div>
+
+                <div class="form-actions">
+                  <button type="button" class="btn btn-soft" id="copy-result-3" data-copy-target="tax">결과 복사</button>
+                  <button type="button" class="btn btn-ghost" id="copy-link-3">링크 복사</button>
+                </div>
+              </div>
+
+              <div class="panel-result" aria-live="polite">
+                <div class="result-card" id="tax-result">
+                  <p class="result-kicker">연금 수령 세금 · 참고용 모의계산</p>
+                  <h3 class="result-title">예상 연금소득세</h3>
+                  <div class="result-main">
+                    <span class="result-main-label">떼는 세금 <span id="tx-rate">연금소득세 5.5%</span></span>
+                    <strong class="result-main-val" id="tx-tax" data-value="0">0원</strong>
+                    <p class="result-main-sub">세후 실수령액 <strong id="tx-net" data-value="0">0원</strong></p>
+                  </div>
+
+                  <div class="mini-grid">
+                    <div class="mini-stat"><span>1,500만원 한도까지 여유</span><strong id="tx-remaining">0만원</strong><small>이 금액까지는 저율 분리과세</small></div>
+                    <div class="mini-stat"><span>55세 미만/연금외수령 시</span><strong>16.5%</strong><small>기타소득세</small></div>
+                  </div>
+
+                  <div class="over-box" id="tx-over-box" hidden>
+                    <h3>1,500만원 초과 — 전액 과세 방식 비교</h3>
+                    <div class="mini-grid">
+                      <div class="mini-stat"><span>16.5% 분리과세 (전액)</span><strong id="tx-split">0원</strong></div>
+                      <div class="mini-stat"><span>종합과세 (기본세율)</span><strong id="tx-comp">0원</strong><small>연금소득공제 <b id="tx-deduction">0만원</b> 적용 · 연금소득금액 <b id="tx-income">0만원</b></small></div>
+                    </div>
+                    <p class="recommend-line">이 조건에서 더 유리해 보이는 쪽: <strong id="tx-recommend">16.5% 분리과세</strong> (다음 해 5월 신고 때 선택)</p>
+                  </div>
+
+                  <p class="result-verdict" id="tx-verdict">연간 수령액과 나이를 입력하면 예상 세금이 계산돼요.</p>
+                  <p class="result-verdict" id="tx-early-note" hidden>55세 미만 인출은 연금소득세가 아니라 기타소득세 16.5%(지방소득세 포함)가 붙어요. 만 55세 이후·가입 5년 경과 요건을 확인하세요.</p>
+
+                  <div class="timeline-block">
+                    <h4 class="timeline-title">나이대별 연금소득세율 타임라인</h4>
+                    <ol class="timeline" id="tx-timeline"></ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- 쿠팡 파트너스 중간 추천 카드 슬롯 (계산 카드 아래 · 기본 비활성) -->
+      <div id="coupang-mid-slot" class="coupang-mid-slot" data-slot-state="off" hidden></div>
+    </section>
+
+    <!-- ===================== 한도·세율 안내 ===================== -->
+    <section class="section" id="guide" aria-labelledby="guide-title">
+      <div class="section-head">
+        <p class="sec-eyebrow">2027년 기준 한눈에</p>
+        <h2 id="guide-title">연금저축·IRP 세액공제와 연금 수령 세금</h2>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>① 넣을 때 — 세액공제</h3>
+          <p>연금저축 600만원, 연금저축+IRP 합산 900만원까지 공제 대상이에요. 900만원을 채우면 최대 148만 5천원(16.5%) 또는 118만 8천원(13.2%)을 돌려받아요.</p>
+          <ul>
+            <li>총급여 5,500만원 이하 / 종합소득 4,500만원 이하 → 16.5%</li>
+            <li>초과 → 13.2% (지방소득세 포함)</li>
+            <li>청년(2027 신설)의 퇴직연금 납입분은 소득 무관 16.5%</li>
+            <li>ISA 만기 전환금은 10%·최대 300만원 추가한도</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <h3>② 굴릴 때 — 적립·운용</h3>
+          <p>연금계좌 안에서 이자·배당·매매차익이 과세이연돼요. 세액공제 받은 납입액과 운용수익은 나중에 연금으로 받을 때 과세돼요.</p>
+          <ul>
+            <li>연간 납입한도 1,800만원(세액공제는 그중 900만원)</li>
+            <li>만 55세 이후·가입 5년 경과부터 연금 수령</li>
+            <li>한 해 수령한도 = 평가액 ÷ (11 − 연금수령연차) × 120%</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <h3>③ 받을 때 — 연금소득세</h3>
+          <p>연 1,500만원 이하 사적연금은 나이에 따라 5.5%·4.4%·3.3% 분리과세로 끝나요. 1,500만원을 넘으면 전액이 16.5% 분리과세 또는 종합과세로 바뀌어요.</p>
+          <ul>
+            <li>55~69세 5.5% · 70~79세 4.4% · 80세 이상 3.3%</li>
+            <li>종신형 계약은 3.3% (2026년부터)</li>
+            <li>55세 전 중도 인출은 기타소득세 16.5%</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="section" style="padding-top:18px;">
+        <div class="table-card">
+          <div class="table-wrap">
+            <table class="ref-table" aria-label="2027 연금계좌 세액공제 요약">
+              <thead>
+                <tr><th>총급여 (종합소득금액)</th><th>공제 대상 한도</th><th>공제율 (지방세 포함)</th><th>900만원 채울 때 최대 환급</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>5,500만원 이하</strong> (4,500만원 이하)</td><td>연금저축 600만 · 합산 900만원</td><td class="num">16.5%</td><td class="num"><strong>1,485,000원</strong></td></tr>
+                <tr><td><strong>5,500만원 초과</strong> (4,500만원 초과)</td><td>연금저축 600만 · 합산 900만원</td><td class="num">13.2%</td><td class="num"><strong>1,188,000원</strong></td></tr>
+                <tr><td>청년 퇴직연금계좌 납입분 (2027 신설)</td><td>합산 900만원 범위 내</td><td class="num">16.5%</td><td class="num">소득 기준 무관</td></tr>
+                <tr><td>ISA 만기 전환금 (별도 추가한도)</td><td>전환금액 10% · 최대 300만원</td><td class="num">16.5% / 13.2%</td><td class="num">+495,000원 / +396,000원</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="section" style="padding-top:18px;">
+        <div class="table-card">
+          <div class="table-wrap">
+            <table class="ref-table" aria-label="연금 수령 세금 요약">
+              <thead>
+                <tr><th>연간 사적연금 수령액</th><th>받는 나이</th><th>세율 (지방세 포함)</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td rowspan="3"><strong>1,500만원 이하</strong></td><td>55~69세</td><td class="num">5.5%</td><td>확정기간형 연금소득세</td></tr>
+                <tr><td>70~79세</td><td class="num">4.4%</td><td>확정기간형 연금소득세</td></tr>
+                <tr><td>80세 이상 · 종신형</td><td class="num">3.3%</td><td>종신형은 나이 무관</td></tr>
+                <tr><td><strong>1,500만원 초과</strong></td><td>나이 무관</td><td class="num">16.5% 또는 종합과세</td><td>전액 과세 · 다음 해 5월 선택</td></tr>
+                <tr><td>55세 미만 연금외수령</td><td>나이 무관</td><td class="num">16.5%</td><td>기타소득세 · 부득이한 사유 예외</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <p class="sec-eyebrow">자주 묻는 질문</p>
+        <h2 id="faq-title">연금저축·IRP FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>2027년 연금저축·IRP 세액공제 한도는 얼마인가요?</summary>
+          <p>연금저축계좌는 연 600만원, 연금저축과 IRP·DC형 퇴직연금계좌 본인 추가납입을 합하면 연 900만원까지 세액공제 대상입니다(소득세법 제59조의3). 2027년에도 한도는 그대로 유지됐습니다. 연금계좌 전체 납입한도는 연 1,800만원이라 900만원을 넘겨 넣을 수는 있지만, 900만원을 넘는 금액은 세액공제되지 않습니다.</p>
+        </details>
+        <details>
+          <summary>세액공제율 16.5%와 13.2%는 어떻게 나뉘나요?</summary>
+          <p>근로소득만 있으면 총급여 5,500만원 이하 16.5%, 초과 13.2%입니다. 근로 외 종합소득이 있으면 종합소득금액 4,500만원 이하 16.5%, 초과 13.2% 기준을 적용합니다. 조문의 세액공제율은 15%·12%이고 여기에 지방소득세 10%를 더해 체감 16.5%·13.2%가 됩니다. 900만원을 가득 채우면 최대 148만 5천원(16.5%) 또는 118만 8천원(13.2%)을 돌려받아요.</p>
+        </details>
+        <details>
+          <summary>2027년부터 바뀌는 청년 퇴직연금 세액공제가 있나요?</summary>
+          <p>2026년 12월 22일 공포된 소득세법(법률 제22151호, 2027년 1월 1일 시행)에 따라, 종합소득이 있는 청년이 퇴직연금계좌(IRP·DC형 본인 추가납입)에 넣은 금액은 소득 수준과 관계없이 15%(지방소득세 포함 16.5%) 세액공제율이 적용됩니다. 총급여 5,500만원을 넘는 청년의 퇴직연금 납입분이 12%에서 15%로 오르는 것입니다. 연금저축계좌 납입분은 특례 대상이 아니고, 청년의 나이 기준은 아직 공개되지 않은 시행령에서 정합니다(정부안은 만 15~34세·군 복무 최대 6년 차감).</p>
+        </details>
+        <details>
+          <summary>ISA 만기자금을 옮기면 세액공제가 더 늘어나나요?</summary>
+          <p>ISA 계약기간이 만료된 날부터 60일 이내에 잔액을 연금저축·IRP로 옮기면 옮긴 금액의 10%, 최대 300만원이 기본 한도(900만원)와 별도로 추가 공제됩니다. 2027년 1월 1일 이후 납입분부터는 생산적금융 ISA 전환금도 같은 300만원 한도에 합산되고, 직전 2개 과세기간에 전환금으로 공제받은 금액을 300만원에서 차감합니다. 300만원은 공제 대상액 한도이므로 16.5% 구간이면 세금이 49만 5천원, 13.2% 구간이면 39만 6천원 줄어요.</p>
+        </details>
+        <details>
+          <summary>12월 31일을 넘겨 넣으면 어떻게 되나요?</summary>
+          <p>연금계좌 세액공제는 그해 12월 31일까지 실제로 납입한 금액만 인정합니다. 금융회사 시스템 마감 시간이 다를 수 있어 며칠 여유를 두는 것이 안전해요. 한도를 넘겨 납입한 금액은 이월공제를 신청하면 다음 연도 세액공제 대상으로 돌릴 수 있어요.</p>
+        </details>
+        <details>
+          <summary>연금을 받을 때 세금은 얼마나 떼나요?</summary>
+          <p>세액공제를 받은 납입액과 운용수익을 연금으로 받으면 받는 해의 나이에 따라 확정기간형은 55~69세 5.5%, 70~79세 4.4%, 80세 이상 3.3%(지방소득세 포함)가 떼입니다. 사망까지 받는 종신형 계약은 나이와 관계없이 3.3%입니다(2026년 1월 1일 이후 수령분). 세액공제를 받지 않은 원금은 비과세예요.</p>
+        </details>
+        <details>
+          <summary>연금수령액이 연 1,500만원을 넘으면 어떻게 되나요?</summary>
+          <p>사적연금(연금저축·IRP 등) 합계가 연 1,500만원 이하면 위 저율 분리과세로 끝납니다. 1,500만원을 넘으면 넘은 돈만이 아니라 그해 받은 금액 전액이 16.5% 분리과세(15%+지방세) 또는 다른 소득과 합산한 종합과세 중 하나로 과세됩니다(소득세법 제14조·제64조의4). 다른 소득이 적으면 종합과세가, 많으면 16.5% 분리과세가 유리할 수 있어 다음 해 5월 신고 때 두 방식을 비교해 보세요.</p>
+        </details>
+        <details>
+          <summary>연금소득공제는 어떻게 적용되나요?</summary>
+          <p>종합과세를 선택하거나 공적연금이 있으면 총연금액에서 연금소득공제를 뺀 금액을 소득으로 봅니다(소득세법 제47조의2). 총연금액 350만원 이하 전액, 350~700만원 구간은 350만원+(초과분 40%), 700~1,400만원 구간은 490만원+(초과분 20%), 1,400만원 초과 구간은 630만원+(초과분 10%)이며 공제 한도는 900만원이에요.</p>
+        </details>
+        <details>
+          <summary>55세 전에 중도 인출하면 어떻게 되나요?</summary>
+          <p>연금 요건(만 55세 이후·가입 5년 경과·연금수령한도 내)을 갖추지 않고 꺼내면 연금외수령으로 보아 세액공제 받은 납입액과 운용수익에 기타소득세 16.5%(지방소득세 포함)가 붙습니다. 다만 3개월 이상 요양이나 천재지변 같은 부득이한 사유로 인출하면 연금소득세율로 낮아질 수 있어요. IRP는 추가로 인출 사유가 제한됩니다.</p>
+        </details>
+        <details>
+          <summary>이 계산 결과만 믿어도 되나요?</summary>
+          <p>본 계산기는 소득세법 제59조의3(연금계좌 세액공제)·제129조(원천징수세율)·제47조의2(연금소득공제)·제64조의4 및 2026년 12월 22일 공포된 개정 법률 제22151호를 바탕으로 한 참고용 모의계산입니다. 세액공제는 결정세액 한도에서만 적용되므로 산출세액이 적으면 환급액이 줄어들 수 있고, 청년 특례의 나이 기준·수령 시기별 원천징수, 종합과세 시 인적공제·건강보험료 영향 등은 단순화했습니다. 실제 세액은 국세청 홈택스 모의계산과 가입 금융회사·세무 전문가에게 확인하세요.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===================== 출처 / 면책 ===================== -->
+    <section class="section" id="sources" aria-labelledby="sources-title">
+      <div class="section-head">
+        <p class="sec-eyebrow">공식 기준 · 출처</p>
+        <h2 id="sources-title">확인한 기관과 법령 (2026-12-24 확인)</h2>
+      </div>
+      <div class="sources-grid">
+        <div class="source-item">
+          <strong>국가법령정보센터 — 소득세법 제59조의3(연금계좌세액공제)</strong>
+          <span>2026-12-22 공포 법률 제22151호 · 2027-01-01 시행 (청년 퇴직연금 15%·ISA 전환 추가한도)</span>
+          <a href="https://www.law.go.kr/LSW/lsSc.do?query=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95" target="_blank" rel="noopener">law.go.kr 소득세법</a>
+        </div>
+        <div class="source-item">
+          <strong>국세청 — 연금계좌 원천징수세율 (소득세법 제129조)</strong>
+          <span>나이별 5%·4%·3% + 지방소득세 10% · 종신형 3% · 1,500만원 기준</span>
+          <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7888&amp;mi=6608" target="_blank" rel="noopener">nts.go.kr 연금소득</a>
+        </div>
+        <div class="source-item">
+          <strong>국세청 — 세율 · 연금소득의 범위</strong>
+          <span>연금계좌 납입요건(연 1,800만원) · 연금수령 요건 · 연금수령한도</span>
+          <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7885&amp;mi=2312" target="_blank" rel="noopener">nts.go.kr 세율</a>
+        </div>
+        <div class="source-item">
+          <strong>금융감독원 통합연금포털</strong>
+          <span>연금저축·IRP·퇴직연금 비교 및 연금 설계 참고</span>
+          <a href="https://100lifeplan.fss.or.kr/" target="_blank" rel="noopener">100lifeplan.fss.or.kr</a>
+        </div>
+        <div class="source-item">
+          <strong>기획재정부 — 2026년 세제개편안</strong>
+          <span>청년 퇴직연금 15% · 생산적금융 ISA 신설 · 전환금 추가한도 합산</span>
+          <a href="https://www.moef.go.kr/" target="_blank" rel="noopener">moef.go.kr</a>
+        </div>
+        <div class="source-item">
+          <strong>KB퇴직연금 — 근로자측면 세제혜택</strong>
+          <span>· 한도·공제율·최대 절세금액 표 교차 확인용</span>
+          <a href="https://okbfex.kbstar.com/quics?page=C023629" target="_blank" rel="noopener">okbfex.kbstar.com</a>
+        </div>
+      </div>
+
+      <div class="disclaimer card" id="disclaimer">
+        <h2>참고용 모의계산 · 세무·법률·금융 자문이 아닙니다</h2>
+        <p>본 계산기는 소득세법 제59조의3·제129조·제47조의2·제64조의4와 2026년 12월 22일 공포된 개정 법률(제22151호) 등 공개된 법령을 바탕으로 한 <strong>참고용 모의계산</strong>이며, 세무·법률·금융 자문이 아닙니다. 세액공제는 결정세액 한도에서만 적용되고, 실제 환급액은 다른 공제·감면·소득 변동에 따라 달라질 수 있습니다. 청년 특례의 나이 기준과 판정 방식은 후속 시행령에서 정해질 예정이며, 연금 수령 시 원천징수·종합과세·건강보험료는 금융회사와 국세청 기준이 우선합니다.</p>
+        <p><strong>실제 세액과 한도는 국세청 홈택스 모의계산, 가입한 금융회사, 세무 전문가를 통해 반드시 확인하세요.</strong></p>
+        <p class="disclaimer-meta">기준 확인일 2026-12-24 · 2027-01-01 시행 소득세법(법률 제22151호, 2026-12-22 공포) · 지방소득세 10% 포함 표기 · 투자 권유 아님(원금·수익률 보장 없음)</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- 연결 배너 · 쿠팡 파트너스 슬롯 (위아래 스택 · 쿠팡은 기본 비활성) -->
+  <div class="slot-stack">
+    <div id="paid-kit-slot" class="slot" hidden></div>
+    <div id="coupang-banner-slot" class="slot" hidden></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">연금나침반</p>
+        <p class="footer-desc">2027 연금저축·IRP 세액공제 &amp; 은퇴 적립액 계산기 · 무료 웹툴 · 2026</p>
+      </div>
+      <div class="footer-meta">
+        <a href="#ps-calculator">계산기</a>
+        <a href="#guide">한도·세율</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">출처</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
